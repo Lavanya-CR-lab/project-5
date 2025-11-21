@@ -1,0 +1,77 @@
+ *{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background: linear-gradient(to bottom right,rgb(95, 95, 255),rgba(255, 67, 195, 0.888));
+    height:100vh;
+    font-family:  sans-serif;
+
+}
+
+.container{
+    background-color: white;
+    border-radius:10px;
+    text-align: center;
+    width:500px;
+    margin:100px auto;
+    height:400px;
+    /* align-content: center; */
+    display:flex;
+    justify-content: center;
+    flex-direction: column;
+    gap:40px;
+
+}
+
+h1{
+    font-size: 40px;
+}
+
+#counter{
+    font-size: 70px;
+    font-weight:bold;
+}
+
+#buttons{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+}
+
+button{
+    border-radius: 7px;
+    padding:10px 25px;
+    font-size:15px;
+    font-weight:700;
+    color:white;
+    border:none;
+    box-shadow: 0 0px 0px rgb(184, 184, 184) ;
+}
+
+#dec{
+    background-color: rgb(253, 55, 55);
+    transition:transform 0.6s ease,box-shadow 1s ease;
+}
+#reset {
+    background-color: rgb(28, 174, 222);
+    transition: transform 0.6s ease, box-shadow 1s ease;}
+
+#inc {
+    background-color: rgb(92, 205, 27);
+    transition: transform 0.6s ease, box-shadow 1s ease;
+}
+
+#dec:hover{
+    transform: translatey(-3px);
+    box-shadow:0 5px 10px rgb(253, 55, 55,0.3);
+}
+#reset:hover {
+    transform: translatey(-3px);
+    box-shadow: 0 5px 10px rgb(28,174,222,0.3);
+}
+#inc:hover {
+    transform: translatey(-3px);
+    box-shadow: 0 5px 10px rgb(92, 205, 27,0.3);
+}
